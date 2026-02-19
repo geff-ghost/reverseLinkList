@@ -1,0 +1,11 @@
+Given the head of a linked list, reverse the list and return the new head
+
+Input: 1 -> 2 -> 3 -> 4 -> 5 -> Null
+Output: 5 -> 4 -> 3 -> 2 -> 1 -> Null
+
+Step By Step Implementation:
+- Initialize three pointers prev as NULL, curr as head, and next as NULL
+- Iterate through the linked list. In a loop, do the following:
+-> Store the next node, next = curr -> next
+-> Update the next pointer of curr to prev, curr -> next = prev
+-> Update prev as curr and curr as next, prev = curr and curr = next
